@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Sub и Function в VBA</title>
+  <desc id="d">Сравнение макроса Sub и функции Function: назначение, возврат значения, способ запуска и примеры кода.</desc>
+  <rect width="900" height="560" fill="#ffffff"/>
+  <text x="40" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2b1d">Макрос (Sub) и функция (Function)</text>
+  <text x="40" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5a6b7b">Оба — процедуры VBA. Разница в том, что они делают и как их вызывают</text>
+
+  <!-- Sub panel -->
+  <rect x="40" y="96" width="392" height="330" rx="14" fill="#f4f8f5" stroke="#107c41" stroke-width="2"/>
+  <rect x="40" y="96" width="392" height="52" rx="14" fill="#107c41"/>
+  <rect x="40" y="134" width="392" height="14" fill="#107c41"/>
+  <text x="62" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Sub — макрос-действие</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#24323f">
+    <circle cx="66" cy="178" r="4" fill="#107c41"/>
+    <text x="80" y="183">Выполняет действие: заполнить, очистить, сохранить</text>
+    <circle cx="66" cy="206" r="4" fill="#107c41"/>
+    <text x="80" y="211">Может не возвращать результат</text>
+    <circle cx="66" cy="234" r="4" fill="#107c41"/>
+    <text x="80" y="239">Запуск: кнопка, Alt+F8, сочетание клавиш</text>
+  </g>
+
+  <rect x="62" y="260" width="348" height="142" rx="10" fill="#0f2b1d"/>
+  <g font-family="Consolas, Courier New, monospace" font-size="12.5">
+    <text x="78" y="284" fill="#7dd3a0">Sub ОчиститьОтчёт()</text>
+    <text x="94" y="306" fill="#d7e5db">Sheets("Отчёт").Range("B2:E100").ClearContents</text>
+    <text x="94" y="328" fill="#d7e5db">MsgBox "Готово"</text>
+    <text x="78" y="350" fill="#7dd3a0">End Sub</text>
+    <text x="78" y="380" fill="#8fa89a">' вызов: ОчиститьОтчёт</text>
+  </g>
+
+  <!-- Function panel -->
+  <rect x="468" y="96" width="392" height="330" rx="14" fill="#fff9ef" stroke="#b45309" stroke-width="2"/>
+  <rect x="468" y="96" width="392" height="52" rx="14" fill="#b45309"/>
+  <rect x="468" y="134" width="392" height="14" fill="#b45309"/>
+  <text x="490" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Function — расчёт</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#24323f">
+    <circle cx="494" cy="178" r="4" fill="#b45309"/>
+    <text x="508" y="183">Возвращает значение через имя функции</text>
+    <circle cx="494" cy="206" r="4" fill="#b45309"/>
+    <text x="508" y="211">Вызывается из формулы или другого кода</text>
+    <circle cx="494" cy="234" r="4" fill="#b45309"/>
+    <text x="508" y="239">Может принимать аргументы и иметь тип</text>
+  </g>
+
+  <rect x="490" y="260" width="348" height="142" rx="10" fill="#2b1a06"/>
+  <g font-family="Consolas, Courier New, monospace" font-size="12.5">
+    <text x="506" y="284" fill="#f6c177">Function НДС(Сумма As Double) As Double</text>
+    <text x="522" y="306" fill="#f0e2cf">НДС = Сумма * 0.12</text>
+    <text x="506" y="328" fill="#f6c177">End Function</text>
+    <text x="506" y="358" fill="#c9b391">' в ячейке: =НДС(B2)</text>
+  </g>
+
+  <!-- Rule -->
+  <rect x="40" y="448" width="820" height="72" rx="12" fill="#eef4ff" stroke="#b9cdf3" stroke-width="1.5"/>
+  <text x="62" y="476" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">Правило выбора</text>
+  <text x="62" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#33415c">Нужно изменить книгу или показать сообщение → Sub. Нужно получить число, текст или дату → Function.</text>
+</svg>

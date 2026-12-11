@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+  <title id="t">SMART-цель автоматизации отчёта</title>
+  <desc id="d">Пять критериев SMART и пример правильно сформулированной цели автоматизации ежемесячного отчёта.</desc>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <text x="40" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f2b1d">Цель автоматизации по SMART</text>
+  <text x="40" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5a6b7b">Цель отличается от желания: у неё есть измеримый результат и срок</text>
+
+  <!-- Five circles -->
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <circle cx="110" cy="160" r="46" fill="#e7f3ec" stroke="#107c41" stroke-width="2"/>
+      <text x="110" y="158" font-size="26" font-weight="800" fill="#107c41">S</text>
+      <text x="110" y="176" font-size="10" fill="#3f5a4a">Specific</text>
+      <text x="110" y="232" font-size="12.5" font-weight="700" fill="#173a26">Конкретная</text>
+      <text x="110" y="250" font-size="11" fill="#5a6b7b">что именно</text>
+      <text x="110" y="266" font-size="11" fill="#5a6b7b">автоматизируем</text>
+    </g>
+    <g>
+      <circle cx="280" cy="160" r="46" fill="#e7f3ec" stroke="#107c41" stroke-width="2"/>
+      <text x="280" y="158" font-size="26" font-weight="800" fill="#107c41">M</text>
+      <text x="280" y="176" font-size="10" fill="#3f5a4a">Measurable</text>
+      <text x="280" y="232" font-size="12.5" font-weight="700" fill="#173a26">Измеримая</text>
+      <text x="280" y="250" font-size="11" fill="#5a6b7b">минуты, ошибки,</text>
+      <text x="280" y="266" font-size="11" fill="#5a6b7b">количество операций</text>
+    </g>
+    <g>
+      <circle cx="450" cy="160" r="46" fill="#e7f3ec" stroke="#107c41" stroke-width="2"/>
+      <text x="450" y="158" font-size="26" font-weight="800" fill="#107c41">A</text>
+      <text x="450" y="176" font-size="10" fill="#3f5a4a">Achievable</text>
+      <text x="450" y="232" font-size="12.5" font-weight="700" fill="#173a26">Достижимая</text>
+      <text x="450" y="250" font-size="11" fill="#5a6b7b">хватает данных</text>
+      <text x="450" y="266" font-size="11" fill="#5a6b7b">и навыков</text>
+    </g>
+    <g>
+      <circle cx="620" cy="160" r="46" fill="#e7f3ec" stroke="#107c41" stroke-width="2"/>
+      <text x="620" y="158" font-size="26" font-weight="800" fill="#107c41">R</text>
+      <text x="620" y="176" font-size="10" fill="#3f5a4a">Relevant</text>
+      <text x="620" y="232" font-size="12.5" font-weight="700" fill="#173a26">Значимая</text>
+      <text x="620" y="250" font-size="11" fill="#5a6b7b">решает реальную</text>
+      <text x="620" y="266" font-size="11" fill="#5a6b7b">проблему</text>
+    </g>
+    <g>
+      <circle cx="790" cy="160" r="46" fill="#e7f3ec" stroke="#107c41" stroke-width="2"/>
+      <text x="790" y="158" font-size="26" font-weight="800" fill="#107c41">T</text>
+      <text x="790" y="176" font-size="10" fill="#3f5a4a">Time-bound</text>
+      <text x="790" y="232" font-size="12.5" font-weight="700" fill="#173a26">Со сроком</text>
+      <text x="790" y="250" font-size="11" fill="#5a6b7b">дедлайн защиты</text>
+      <text x="790" y="266" font-size="11" fill="#5a6b7b">проекта</text>
+    </g>
+  </g>
+
+  <!-- Example -->
+  <rect x="40" y="316" width="820" height="112" rx="14" fill="#fff9ef" stroke="#e0b878" stroke-width="1.5"/>
+  <rect x="40" y="316" width="7" height="112" rx="3.5" fill="#b45309"/>
+  <text x="68" y="344" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7a4a06">Пример цели</text>
+  <text x="68" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#24323f">«Сократить подготовку ежемесячного отчёта с 40 до 5 минут и исключить ошибки</text>
+  <text x="68" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#24323f">переноса данных к 30 июня, автоматизировав выгрузку и сводку средствами VBA».</text>
+
+  <!-- Before / after -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="40" y="452" width="392" height="44" rx="10" fill="#fdf1f0" stroke="#e7b6b2"/>
+    <text x="58" y="479" font-size="12.5" fill="#8a2c26">Было: 40 минут, 3 файла, ручной перенос и проверка</text>
+    <rect x="468" y="452" width="392" height="44" rx="10" fill="#eaf6ef" stroke="#9fceb1"/>
+    <text x="486" y="479" font-size="12.5" fill="#0f5a31">Стало: 5 минут, одна кнопка, единый источник данных</text>
+  </g>
+</svg>
